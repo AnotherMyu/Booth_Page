@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photobooth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <form>
+      <label for="service">Photobooth</label>
+      <select name="service" id="service">
+        <option value="0">Choose</option>
+        <option value="a">100k</option>
+        <option value="b">50k</option>
+      </select>
+
+      <label for="token-input">Token</label>
+      <div class="token-input" id="token-input">
+        <input type="number" maxlength="1" class="digit" />
+        <input type="number" maxlength="1" class="digit" />
+        <input type="number" maxlength="1" class="digit" />
+        <input type="number" maxlength="1" class="digit" />
+        <input type="number" maxlength="1" class="digit" />
+        <input type="number" maxlength="1" class="digit" />
+      </div>
+
+      <div class="token-display">
+        <strong>Token:</strong> <span id="token"></span>
+      </div>
+
+      <button type="submit">Confirm</button>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
